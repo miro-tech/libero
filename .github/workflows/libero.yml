@@ -3,7 +3,7 @@ name: LiberoVPN Update
 
 on:
   schedule:
-    - cron: "0 */12 * * *"
+    - cron: "1 1 * 7 2"
   workflow_dispatch:
 
 permissions:
